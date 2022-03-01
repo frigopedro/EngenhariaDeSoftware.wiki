@@ -1,1 +1,3 @@
 Welcome to the EngenhariaDeSoftware wiki!
+
+![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/4bb25006-97e8-40d9-b6ed-2129c823d4bb/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220301%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220301T001029Z&X-Amz-Expires=86400&X-Amz-Signature=853c9a898e1bc8f75197c67e53daa5a05f2c08a81d7bc087291ec7a823ea1dbf&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
