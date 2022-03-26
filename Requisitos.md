@@ -1,3 +1,4 @@
+Vitor Chueng:
 1. Criar um site de forma rápida, personalizável e fácil.
 2. Editar esse site a qualquer momento.
 3. Conectar esse site com meios de pagamento como paypal ou BoaCompra.
